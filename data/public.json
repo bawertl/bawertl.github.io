@@ -1,6 +1,48 @@
 {
   "history": [
-    {"stamp": "2026-12-10T20:40:00Z", "download": 371, "star": 5, "repo": 5}
+    {
+      "stamp": "2026-12-10T20:40:00Z",
+      "download": 371,
+      "star": 5,
+      "repo": 5
+    },
+    {
+      "stamp": "2026-12-12T14:45:38Z",
+      "download": 407,
+      "star": 10,
+      "repo": 6
+    }
   ],
-  "artwork": {}
+  "artwork": {
+    "Apple-Design-Skill": {
+      "urls": [],
+      "revision": "2026-11-22T06:50:47Z"
+    },
+    "bawertL-Zelda-OoTR-PS5-Cheat-Menu": {
+      "urls": [
+        "https://raw.githubusercontent.com/bawertl/bawertL-Zelda-OoTR-PS5-Cheat-Menu/main/logo.png",
+        "https://raw.githubusercontent.com/bawertl/bawertL-Zelda-OoTR-PS5-Cheat-Menu/main/cheat-menu-v030-main.png"
+      ],
+      "revision": "2026-12-12T14:43:03Z"
+    },
+    "BGH-Universal-PS5-Game-Hub": {
+      "urls": [
+        "https://github.com/user-attachments/assets/38fcf410-3211-43dd-bf1c-9b7f2c51a994",
+        "https://github.com/user-attachments/assets/a60c1c4f-42e6-41ba-ac28-1c14e3aa1447"
+      ],
+      "revision": "2026-11-01T00:13:53Z"
+    },
+    "Diablo-III-PS5-CheatRunner-CUSA00433": {
+      "urls": [
+        "https://raw.githubusercontent.com/bawertl/Diablo-III-PS5-CheatRunner-CUSA00433/main/BawertL%20im%20dynamischen%20Pinselstil.png"
+      ],
+      "revision": "2026-11-01T01:08:00Z"
+    },
+    "EglantinePS5": {
+      "urls": [
+        "https://raw.githubusercontent.com/bawertl/EglantinePS5/main/sce_sys/icon0.png"
+      ],
+      "revision": "2026-11-08T15:49:12Z"
+    }
+  }
 }
